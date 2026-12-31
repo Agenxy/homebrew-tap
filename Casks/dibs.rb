@@ -50,20 +50,20 @@ cask "dibs" do
     EOS
   end
 
-  version "0.0.59"
+  version "0.0.60"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "c7c81cc545550567e5fccf7c774ba24e4620a4a9579b5de68c2e54ec6e898f8f"
+    sha256 "02c77ad9540c399e334cf7e81df31a4a644591bbe1698e6e0f96e96f9a406e5c"
     url "https://github.com/Agenxy/dibs/releases/download/v#{version}/dibs_#{version}_darwin_arm64.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "fc0da7e438032f0e4cbc18f18b8abd99e3ca69ea26c649c9d7351aa24253c7a0"
+      sha256 "9a9441140a8ea59e8a561918153eb5c3d51491693c7debf446afd9714be014d7"
       url "https://github.com/Agenxy/dibs/releases/download/v#{version}/dibs_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6d528b9accb2fbbbeaa47a316dc10512bc432e1fb9075bfcad9b515faa4f8897"
+      sha256 "0a762e6c7a3cce78ff4be11850e91bb3fbce1e63dc3d3c7abfe712d43b0d0bdb"
       url "https://github.com/Agenxy/dibs/releases/download/v#{version}/dibs_#{version}_linux_amd64.tar.gz"
     end
   end
